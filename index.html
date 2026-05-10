@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Hockey Stick ApS</title>
+<style>
+  :root { --fg:#1a1a1a; --muted:#555; --bg:#fff; --accent:#0066cc; --border:#e5e5e5; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; margin-top: 0; }
+  h2 { font-size: 1.35rem; margin-top: 2.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  .lang-switch { display: flex; gap: 0.5rem; margin-bottom: 2rem; }
+  .lang-switch button { background: var(--bg); border: 1px solid var(--border); padding: 0.5rem 1rem; cursor: pointer; border-radius: 6px; font-size: 0.9rem; }
+  .lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  section[hidden] { display: none; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 3rem 0 1.5rem; }
+  .meta { font-size: 0.85rem; color: var(--muted); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
+  th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+  th { background: #fafafa; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <button id="btn-da" class="active" onclick="setLang('da')">Dansk</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<!-- ============================== DANSK ============================== -->
+<section id="lang-da">
+<h1>Privatlivspolitik</h1>
+<p class="meta">Senest opdateret: 10. maj 2026</p>
+
+<p>Denne privatlivspolitik beskriver, hvordan <strong>Hockey Stick ApS</strong> ("vi", "os", "vores") indsamler, behandler og beskytter personoplysninger, når du bruger vores tjenester, herunder <strong>PickupBot</strong> (voice- og SMS-agenter til restauranter, klinikker og andre virksomheder) og <strong>Real Talk Lingo</strong> (sprogapp).</p>
+
+<h2>1. Dataansvarlig</h2>
+<p>
+  Hockey Stick ApS<br>
+  CVR: 45733270 / VAT: DK45733270<br>
+  Saxogade 1, 3. sal<br>
+  1662 København V<br>
+  Danmark<br>
+  Kontakt: <a href="mailto:jakob.bjorndahl@gmail.com">jakob.bjorndahl@gmail.com</a><br>
+  Telefon: +45 31 40 88 99
+</p>
+
+<h2>2. Hvilke data indsamler vi</h2>
+
+<h3>2.1 PickupBot (voice- og SMS-agenter)</h3>
+<p>Når du ringer eller sender SMS til en virksomhed, der bruger PickupBot, behandler vi:</p>
+<ul>
+  <li><strong>Telefonnummer</strong> (modtaget via Twilio)</li>
+  <li><strong>Navn</strong> oplyst under samtalen</li>
+  <li><strong>Leveringsadresse</strong> (gade, husnummer, postnummer, by, etage/dør)</li>
+  <li><strong>Ordredetaljer</strong> (varer, mængder, beløb, betalingsmetode, leveringsmåde)</li>
+  <li><strong>Stemmeoptagelser og transskriptioner</strong> af telefonsamtaler med voice-agenten</li>
+  <li><strong>SMS-historik</strong> mellem dig og virksomheden</li>
+  <li><strong>Tidspunkter</strong> for opkald og beskeder</li>
+</ul>
+
+<h3>2.2 Real Talk Lingo</h3>
+<ul>
+  <li><strong>Konto-information</strong> (email, navn) hvis du opretter en bruger</li>
+  <li><strong>Sproglige data</strong> (tekst og lyd) du indtaster eller indtaler i appen</li>
+  <li><strong>Brugsdata</strong> (lektioner gennemført, fremgang)</li>
+</ul>
+
+<h3>2.3 Dashboard og administration</h3>
+<ul>
+  <li><strong>Login-oplysninger</strong> for restaurant-/virksomhedsejere (email, krypteret password via Supabase Auth)</li>
+  <li><strong>Session-cookies</strong> til at holde dig logget ind</li>
+</ul>
+
+<h2>3. Formål og retsgrundlag</h2>
+<table>
+  <tr><th>Formål</th><th>Retsgrundlag (GDPR)</th></tr>
+  <tr><td>Modtage og behandle ordrer / bookinger</td><td>Art. 6(1)(b) — opfyldelse af aftale</td></tr>
+  <tr><td>Levere varer/services til oplyst adresse</td><td>Art. 6(1)(b)</td></tr>
+  <tr><td>Forbedre voice-agentens kvalitet via samtalehistorik</td><td>Art. 6(1)(f) — legitim interesse</td></tr>
+  <tr><td>Overholde regnskabs- og bogføringspligt</td><td>Art. 6(1)(c) — retlig forpligtelse</td></tr>
+  <tr><td>Sende driftsbeskeder (ordrebekræftelse, status)</td><td>Art. 6(1)(b)</td></tr>
+  <tr><td>Sprogtræning i Real Talk Lingo</td><td>Art. 6(1)(b)</td></tr>
+</table>
+
+<h2>4. Opbevaringsperioder</h2>
+<ul>
+  <li><strong>Ordredata:</strong> opbevares i op til 5 år (bogføringsloven)</li>
+  <li><strong>Stemmeoptagelser og transskriptioner:</strong> op til 90 dage, derefter slettes lyd; transskription kan opbevares anonymiseret til kvalitetsforbedring</li>
+  <li><strong>SMS-historik:</strong> op til 12 måneder</li>
+  <li><strong>Konto-data:</strong> så længe kontoen er aktiv + 30 dage efter sletning</li>
+</ul>
+
+<h2>5. Databehandlere og tredjeparter</h2>
+<p>Vi anvender følgende underdatabehandlere:</p>
+<table>
+  <tr><th>Leverandør</th><th>Funktion</th><th>Lokation</th></tr>
+  <tr><td>Twilio Inc.</td><td>Telefoni og SMS</td><td>EU/USA (SCC)</td></tr>
+  <tr><td>Dograh</td><td>Voice-agent platform</td><td>USA (SCC)</td></tr>
+  <tr><td>Supabase Inc.</td><td>Database og authentication</td><td>EU</td></tr>
+  <tr><td>OpenAI</td><td>AI-sprogmodel (transskription, generering)</td><td>USA (SCC)</td></tr>
+  <tr><td>Anthropic</td><td>AI-sprogmodel (Claude)</td><td>USA (SCC)</td></tr>
+  <tr><td>Cloudflare Inc.</td><td>DNS, CDN, tunnel</td><td>Globalt</td></tr>
+  <tr><td>Hostinger</td><td>VPS-hosting</td><td>EU</td></tr>
+</table>
+<p>Overførsler til USA sker på baggrund af EU-Kommissionens standardkontraktbestemmelser (SCC) og/eller EU-US Data Privacy Framework.</p>
+
+<h2>6. Dine rettigheder</h2>
+<p>Du har efter GDPR ret til:</p>
+<ul>
+  <li>Indsigt i hvilke data vi behandler om dig</li>
+  <li>Berigtigelse af forkerte oplysninger</li>
+  <li>Sletning ("retten til at blive glemt")</li>
+  <li>Begrænsning af behandling</li>
+  <li>Dataportabilitet</li>
+  <li>Indsigelse mod behandling baseret på legitim interesse</li>
+  <li>At klage til <a href="https://www.datatilsynet.dk" target="_blank" rel="noopener">Datatilsynet</a></li>
+</ul>
+<p>Anmodninger sendes til <a href="mailto:jakob.bjorndahl@gmail.com">jakob.bjorndahl@gmail.com</a>.</p>
+
+<h2>7. Sikkerhed</h2>
+<p>Vi anvender HTTPS/TLS, krypteret datalagring, adgangskontrol via Supabase Auth, og rollebaserede tilladelser. Adgang til personoplysninger er begrænset til personer med arbejdsmæssigt behov.</p>
+
+<h2>8. Cookies</h2>
+<p>Vores dashboard anvender kun nødvendige session-cookies til login. Vi anvender ikke tracking- eller marketing-cookies.</p>
+
+<h2>9. Ændringer</h2>
+<p>Vi kan opdatere denne politik. Den til enhver tid gældende version findes på denne side med opdateret dato øverst.</p>
+
+</section>
+
+<!-- ============================== ENGLISH ============================== -->
+<section id="lang-en" hidden>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 10 May 2026</p>
+
+<p>This privacy policy describes how <strong>Hockey Stick ApS</strong> ("we", "us", "our") collects, processes, and protects personal data when you use our services, including <strong>PickupBot</strong> (voice and SMS agents for restaurants, clinics, and other businesses) and <strong>Real Talk Lingo</strong> (language app).</p>
+
+<h2>1. Data Controller</h2>
+<p>
+  Hockey Stick ApS<br>
+  Company reg. (CVR): 45733270 / VAT: DK45733270<br>
+  Saxogade 1, 3rd floor<br>
+  1662 Copenhagen V<br>
+  Denmark<br>
+  Contact: <a href="mailto:jakob.bjorndahl@gmail.com">jakob.bjorndahl@gmail.com</a><br>
+  Phone: +45 31 40 88 99
+</p>
+
+<h2>2. Data We Collect</h2>
+
+<h3>2.1 PickupBot (voice and SMS agents)</h3>
+<p>When you call or text a business using PickupBot, we process:</p>
+<ul>
+  <li><strong>Phone number</strong> (received via Twilio)</li>
+  <li><strong>Name</strong> provided during the conversation</li>
+  <li><strong>Delivery address</strong> (street, house number, postal code, city, floor/door)</li>
+  <li><strong>Order details</strong> (items, quantities, amounts, payment method, delivery mode)</li>
+  <li><strong>Voice recordings and transcripts</strong> of phone conversations with the voice agent</li>
+  <li><strong>SMS history</strong> between you and the business</li>
+  <li><strong>Timestamps</strong> of calls and messages</li>
+</ul>
+
+<h3>2.2 Real Talk Lingo</h3>
+<ul>
+  <li><strong>Account information</strong> (email, name) if you create a user</li>
+  <li><strong>Language data</strong> (text and audio) you input or record in the app</li>
+  <li><strong>Usage data</strong> (lessons completed, progress)</li>
+</ul>
+
+<h3>2.3 Dashboard and administration</h3>
+<ul>
+  <li><strong>Login credentials</strong> for restaurant/business owners (email, encrypted password via Supabase Auth)</li>
+  <li><strong>Session cookies</strong> to keep you signed in</li>
+</ul>
+
+<h2>3. Purposes and Legal Basis</h2>
+<table>
+  <tr><th>Purpose</th><th>Legal basis (GDPR)</th></tr>
+  <tr><td>Receive and process orders / bookings</td><td>Art. 6(1)(b) — performance of contract</td></tr>
+  <tr><td>Deliver goods/services to provided address</td><td>Art. 6(1)(b)</td></tr>
+  <tr><td>Improve voice agent quality via conversation history</td><td>Art. 6(1)(f) — legitimate interest</td></tr>
+  <tr><td>Comply with accounting and bookkeeping obligations</td><td>Art. 6(1)(c) — legal obligation</td></tr>
+  <tr><td>Send operational messages (order confirmation, status)</td><td>Art. 6(1)(b)</td></tr>
+  <tr><td>Language training in Real Talk Lingo</td><td>Art. 6(1)(b)</td></tr>
+</table>
+
+<h2>4. Retention Periods</h2>
+<ul>
+  <li><strong>Order data:</strong> retained up to 5 years (Danish Bookkeeping Act)</li>
+  <li><strong>Voice recordings and transcripts:</strong> up to 90 days, after which audio is deleted; transcripts may be retained anonymized for quality improvement</li>
+  <li><strong>SMS history:</strong> up to 12 months</li>
+  <li><strong>Account data:</strong> while account is active + 30 days after deletion</li>
+</ul>
+
+<h2>5. Sub-processors and Third Parties</h2>
+<p>We use the following sub-processors:</p>
+<table>
+  <tr><th>Provider</th><th>Function</th><th>Location</th></tr>
+  <tr><td>Twilio Inc.</td><td>Telephony and SMS</td><td>EU/US (SCC)</td></tr>
+  <tr><td>Dograh</td><td>Voice agent platform</td><td>US (SCC)</td></tr>
+  <tr><td>Supabase Inc.</td><td>Database and authentication</td><td>EU</td></tr>
+  <tr><td>OpenAI</td><td>AI language model (transcription, generation)</td><td>US (SCC)</td></tr>
+  <tr><td>Anthropic</td><td>AI language model (Claude)</td><td>US (SCC)</td></tr>
+  <tr><td>Cloudflare Inc.</td><td>DNS, CDN, tunnel</td><td>Global</td></tr>
+  <tr><td>Hostinger</td><td>VPS hosting</td><td>EU</td></tr>
+</table>
+<p>Transfers to the US are made under the EU Commission's Standard Contractual Clauses (SCC) and/or EU-US Data Privacy Framework.</p>
+
+<h2>6. Your Rights</h2>
+<p>Under GDPR you have the right to:</p>
+<ul>
+  <li>Access the data we process about you</li>
+  <li>Rectification of inaccurate data</li>
+  <li>Erasure ("right to be forgotten")</li>
+  <li>Restriction of processing</li>
+  <li>Data portability</li>
+  <li>Object to processing based on legitimate interest</li>
+  <li>Lodge a complaint with the <a href="https://www.datatilsynet.dk/english" target="_blank" rel="noopener">Danish Data Protection Agency</a></li>
+</ul>
+<p>Send requests to <a href="mailto:jakob.bjorndahl@gmail.com">jakob.bjorndahl@gmail.com</a>.</p>
+
+<h2>7. Security</h2>
+<p>We use HTTPS/TLS, encrypted data storage, access control via Supabase Auth, and role-based permissions. Access to personal data is limited to persons with a legitimate work need.</p>
+
+<h2>8. Cookies</h2>
+<p>Our dashboard uses only essential session cookies for login. We do not use tracking or marketing cookies.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy. The current version is always available on this page with the updated date at the top.</p>
+
+</section>
+
+<hr>
+<p class="meta">© 2026 Hockey Stick ApS · CVR 45733270</p>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-da').hidden = (lang !== 'da');
+    document.getElementById('lang-en').hidden = (lang !== 'en');
+    document.getElementById('btn-da').classList.toggle('active', lang === 'da');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('pp-lang', lang); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('pp-lang');
+    if (saved === 'en') setLang('en');
+  } catch(e) {}
+</script>
+
+</body>
+</html>
